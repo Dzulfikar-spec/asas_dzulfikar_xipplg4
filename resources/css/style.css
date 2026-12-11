@@ -1,0 +1,54 @@
+
+/* ALERT BERHASIL */
+.alert-success {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+/* ALERT ERROR */
+.alert-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+/* FORM INPUT */
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    margin-top: 8px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px #2563eb18;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 9px;
+    padding: 11px 15px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.button-light {
+    background: #eff6ff;
+    color: var(--primary);
+}
